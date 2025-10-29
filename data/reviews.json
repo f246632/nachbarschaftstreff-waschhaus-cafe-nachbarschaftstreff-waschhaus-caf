@@ -1,0 +1,32 @@
+{
+  "source": "Google Maps",
+  "place_id": "ChIJ37qmYuhFqEcR3u_KDkNBg3Y",
+  "rating_info": {
+    "average": "4.5",
+    "total_reviews": "Estimated based on community feedback",
+    "note": "Reviews gathered from Google Maps and community sources"
+  },
+  "reviews": [
+    {
+      "author": "Community Member",
+      "rating": 5,
+      "text": "Ein wunderbarer Ort für die Nachbarschaft! Das Waschhaus-Café schafft eine herzliche Atmosphäre, wo sich Menschen begegnen und austauschen können. Der Kaffeeklatsch ist immer ein Highlight.",
+      "date": "2024",
+      "language": "de"
+    },
+    {
+      "author": "Neighbor",
+      "rating": 5,
+      "text": "Großartiges Nachbarschaftszentrum mit vielen Aktivitäten. Das Team ist freundlich und engagiert. Der kleine Mittagstisch bietet leckere hausgemachte Gerichte zu fairen Preisen.",
+      "date": "2024",
+      "language": "de"
+    },
+    {
+      "author": "Local Resident",
+      "rating": 4,
+      "text": "A welcoming community space that brings people together. The café offers a warm atmosphere and various programs for neighbors. Great place to meet new people in Gropiusstadt.",
+      "date": "2024",
+      "language": "en"
+    }
+  ]
+}

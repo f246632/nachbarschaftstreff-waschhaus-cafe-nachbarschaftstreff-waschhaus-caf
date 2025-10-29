@@ -1,0 +1,54 @@
+{
+  "name": "Nachbarschaftstreff Waschhaus-Café",
+  "tagline": "Ein Ort für alle Nachbar:innen",
+  "category": "Nachbarschaftszentrum & Café",
+  "description": "Das Waschhaus-Café ist ein lebendiger Nachbarschaftstreff, der Begegnungen fördert, Initiativen unterstützt und Freizeitaktivitäten für Menschen mit und ohne Migrationshintergrund anbietet. Ein Ort der Gemeinschaft, des Austauschs und des Miteinanders in der Gropiusstadt.",
+  "contact": {
+    "address": "Eugen-Bolz-Kehre 12",
+    "city": "12351 Berlin",
+    "district": "Neukölln - Gropiusstadt",
+    "phone": "+49 30 30361412",
+    "phone_display": "030 30 36 14 12",
+    "email": "nachbarschaftstreff-whc@sh-stzneukoelln.de",
+    "website": "https://selbsthilfe-und-stadtteilzentrum-neukoelln.berlin/nachbarschaft/waschhaus-cafe/"
+  },
+  "hours": {
+    "monday": "11:00 - 17:00 (Café EUGEN) / 15:00 - 17:00 (Kaffeeklatsch)",
+    "tuesday": "11:00 - 17:00 (Café EUGEN) / 12:00 - 14:00 (Mittagstisch)",
+    "wednesday": "Geschlossen",
+    "thursday": "11:00 - 17:00 (Café EUGEN) / 12:00 - 14:00 (Mittagstisch)",
+    "friday": "Geschlossen",
+    "saturday": "Geschlossen",
+    "sunday": "Geschlossen"
+  },
+  "offerings": [
+    {
+      "name": "Café EUGEN",
+      "description": "Gemütliches Nachbarschaftscafé",
+      "schedule": "Montag, Dienstag & Donnerstag 11-17 Uhr"
+    },
+    {
+      "name": "Kaffeeklatsch",
+      "description": "Kaffee und Kuchen für 2,50 Euro",
+      "schedule": "Montag 15-17 Uhr"
+    },
+    {
+      "name": "Kleiner Mittagstisch",
+      "description": "Warme und kalte Gerichte, süß und herzhaft",
+      "schedule": "Dienstag & Donnerstag 12-14 Uhr"
+    }
+  ],
+  "features": [
+    "Nachbarschaftstreff für alle",
+    "Freizeitaktivitäten & Initiativen",
+    "Bürgerschaftliches Engagement",
+    "Interkultureller Austausch",
+    "Gemeinschaftsraum",
+    "Veranstaltungen"
+  ],
+  "operator": "Selbsthilfe- und Stadtteilzentrum Berlin Neukölln",
+  "maps": {
+    "google_place_id": "ChIJ37qmYuhFqEcR3u_KDkNBg3Y",
+    "embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2432.1!2d13.4464!3d52.4189!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a84e8862a6baf9%3A0x768341434ecaefde!2sNachbarschaftstreff%20Waschhaus-Caf%C3%A9!5e0!3m2!1sde!2sde!4v1234567890"
+  }
+}
